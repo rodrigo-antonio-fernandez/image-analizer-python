@@ -1,0 +1,33 @@
+{
+  "name": "image-analizer-orchestrator",
+  "version": "1.0.0",
+  "description": "Detects which product images are labels and which labels are in English. OCR via PaddleOCR microservice; label heuristic + language detection in Node/TS.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "dist/analizarProducto.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "dev": "node --import tsx/esm --watch src/server.ts",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "franc": "^6.2.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "@types/supertest": "^6.0.2",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.1.5",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.3"
+  }
+}
