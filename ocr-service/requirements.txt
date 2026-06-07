@@ -1,0 +1,16 @@
+# Pinned for the documented PaddleOCR 2.x API (use_angle_cls=True, .ocr(img, cls=True)).
+# PaddleOCR 3.x is a breaking change (use_textline_orientation, .predict) — do NOT
+# bump without updating ocr_engine.py accordingly.
+#
+# paddlepaddle is the CPU build. The GPU build is the separate `paddlepaddle-gpu`
+# package — do NOT install it here.
+
+paddlepaddle==2.6.2
+paddleocr==2.7.3
+
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+pydantic==2.7.4
+pillow==10.3.0
+numpy==1.26.4
